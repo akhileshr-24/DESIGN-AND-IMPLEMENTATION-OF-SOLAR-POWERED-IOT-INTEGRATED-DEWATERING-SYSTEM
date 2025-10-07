@@ -1,0 +1,2 @@
+# DESIGN-AND-IMPLEMENTATION-OF-SOLAR-POWERED-IOT-INTEGRATED-DEWATERING-SYSTEM
+Our Solar-Powered IoT Integrated Dewatering System uses solar energy to power pumps for mine water removal. An ESP32 monitors water levels and power through sensors, sending data to Blynk IoT. A relay controls the pump automatically, ensuring efficient, low-cost, and eco-friendly dewatering with hybrid backup and minimal maintenance
